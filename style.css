@@ -72,7 +72,7 @@ body {
     color: #ffb3c6;
     letter-spacing: .1em;
     white-space: nowrap;
-    text-shadow: 
+    text-shadow:
         0 0 20px rgba(255, 77, 109, .6),
         0 0 40px rgba(255, 77, 109, .3),
         0 0 60px rgba(255, 77, 109, .1);
@@ -94,10 +94,12 @@ body {
         transform: scale(0);
         opacity: 0;
     }
+
     60% {
         transform: scale(1.15);
         opacity: 1;
     }
+
     100% {
         transform: scale(1);
         opacity: 1;
@@ -128,8 +130,17 @@ body {
 }
 
 @keyframes g-pulse {
-    0%, 100% { opacity: .5; transform: translateX(-50%) scale(1); }
-    50% { opacity: .9; transform: translateX(-50%) scale(1.1); }
+
+    0%,
+    100% {
+        opacity: .5;
+        transform: translateX(-50%) scale(1);
+    }
+
+    50% {
+        opacity: .9;
+        transform: translateX(-50%) scale(1.1);
+    }
 }
 
 .character-entrance {
@@ -141,7 +152,11 @@ body {
         transform: scale(0) translateY(10vmin);
         opacity: 0;
     }
-    50% { opacity: 1; }
+
+    50% {
+        opacity: 1;
+    }
+
     100% {
         transform: scale(1) translateY(0);
         opacity: 1;
@@ -155,8 +170,15 @@ body {
 }
 
 @keyframes char-sway {
-    0%, 100% { transform: rotate(0.5deg); }
-    50% { transform: rotate(-0.5deg); }
+
+    0%,
+    100% {
+        transform: rotate(0.5deg);
+    }
+
+    50% {
+        transform: rotate(-0.5deg);
+    }
 }
 
 /* ============================================
@@ -186,7 +208,7 @@ body {
     height: 14vmin;
     background: var(--skin);
     border-radius: 50% 50% 48% 48% / 55% 55% 45% 45%;
-    box-shadow: 
+    box-shadow:
         inset -0.5vmin -0.5vmin 2vmin rgba(0, 0, 0, .05),
         inset 0.5vmin 0.5vmin 2vmin var(--skin-light);
     z-index: 5;
@@ -202,12 +224,26 @@ body {
     animation: blink 4s infinite;
 }
 
-.eye-l { left: 28%; }
-.eye-r { left: 60%; }
+.eye-l {
+    left: 28%;
+}
+
+.eye-r {
+    left: 60%;
+}
 
 @keyframes blink {
-    0%, 45%, 55%, 100% { transform: scaleY(1); }
-    50% { transform: scaleY(0.1); }
+
+    0%,
+    45%,
+    55%,
+    100% {
+        transform: scaleY(1);
+    }
+
+    50% {
+        transform: scaleY(0.1);
+    }
 }
 
 .cheek {
@@ -220,8 +256,13 @@ body {
     filter: blur(0.3vmin);
 }
 
-.cheek-l { left: 10%; }
-.cheek-r { left: 66%; }
+.cheek-l {
+    left: 10%;
+}
+
+.cheek-r {
+    left: 66%;
+}
 
 .nose {
     position: absolute;
@@ -245,8 +286,15 @@ body {
 }
 
 @keyframes smile {
-    0%, 100% { transform: scale(1); }
-    50% { transform: scale(1.05) translateY(-0.2vmin); }
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.05) translateY(-0.2vmin);
+    }
 }
 
 /* ---------- HAIR ---------- */
@@ -260,28 +308,29 @@ body {
     position: absolute;
     inset: 0;
     z-index: 1;
+    pointer-events: none;
 }
 
 .b1 {
     width: 15vmin;
     height: 14vmin;
-    top: 1vmin;
-    left: 1vmin;
+    top: 20vmin;
+    left: 7vmin;
     background: var(--hair-dk);
 }
 
 .b2 {
     width: 13vmin;
     height: 13vmin;
-    top: 5vmin;
-    left: 8vmin;
+    top: 24vmin;
+    left: 14vmin;
 }
 
 .b3 {
     width: 12vmin;
     height: 11vmin;
-    top: -1vmin;
-    left: 5vmin;
+    top: 18vmin;
+    left: 11vmin;
     background: var(--hair-dk);
 }
 
@@ -295,43 +344,43 @@ body {
 .f1 {
     width: 10vmin;
     height: 9vmin;
-    top: -2vmin;
+    top: 0vmin;
     left: 2vmin;
 }
 
 .f2 {
     width: 9vmin;
     height: 9vmin;
-    top: -1vmin;
+    top: 1vmin;
     left: 7vmin;
     background: var(--hair-dk);
 }
 
 .f3 {
     width: 8vmin;
-    height: 8vmin;
-    top: 2vmin;
+    height: 7vmin;
+    top: 1vmin;
     left: 0;
 }
 
 .f4 {
     width: 7vmin;
-    height: 7vmin;
-    top: 1vmin;
+    height: 6vmin;
+    top: 0vmin;
     left: 12vmin;
 }
 
 .f5 {
     width: 6vmin;
-    height: 6vmin;
-    top: 6vmin;
+    height: 5vmin;
+    top: 3vmin;
     left: -0.5vmin;
 }
 
 .f6 {
     width: 6vmin;
-    height: 6vmin;
-    top: 5vmin;
+    height: 5vmin;
+    top: 2vmin;
     left: 13vmin;
     background: var(--hair-dk);
 }
@@ -347,8 +396,15 @@ body {
 }
 
 @keyframes hat-tilt {
-    0%, 100% { transform: rotate(-20deg) translateY(0); }
-    50% { transform: rotate(-18deg) translateY(-0.3vmin); }
+
+    0%,
+    100% {
+        transform: rotate(-20deg) translateY(0);
+    }
+
+    50% {
+        transform: rotate(-18deg) translateY(-0.3vmin);
+    }
 }
 
 .hat-crown {
@@ -356,7 +412,7 @@ body {
     height: 7vmin;
     background: linear-gradient(135deg, var(--hat-lt) 0%, var(--hat) 50%, var(--hat-sh) 100%);
     border-radius: 50% 50% 10% 10%;
-    box-shadow: 
+    box-shadow:
         inset 0 -1vmin 2vmin rgba(0, 0, 0, .1),
         0 0.5vmin 1vmin rgba(0, 0, 0, .1);
 }
@@ -393,7 +449,7 @@ body {
     height: 100%;
     background: linear-gradient(170deg, var(--shirt) 50%, var(--shirt-sh));
     border-radius: 5vmin 4vmin 3vmin 4vmin;
-    box-shadow: 
+    box-shadow:
         inset -1vmin 0 2vmin rgba(0, 0, 0, .04),
         0 0.5vmin 1vmin rgba(0, 0, 0, .1);
 }
@@ -440,16 +496,15 @@ body {
     transform-origin: top center;
 }
 
-/* Right Arm - Waving (natural raised position on right side) */
+/* Right Arm - Raised (character's right = viewer's LEFT side) */
 .arm-right {
-    top: 38vmin;
-    left: 20vmin;
+    top: 37vmin;
+    left: 5vmin;
     width: 5vmin;
     height: 9vmin;
-    transform: rotate(60deg);
+    transform: rotate(65deg);
     z-index: 21;
     transform-origin: top center;
-    animation: wave-upper 1.2s ease-in-out infinite;
 }
 
 .arm-lower-right {
@@ -457,67 +512,64 @@ body {
     left: 0.3vmin;
     width: 4.5vmin;
     height: 8vmin;
-    transform: rotate(50deg);
+    transform: rotate(-70deg);
     transform-origin: top center;
-    animation: wave-lower 1.2s ease-in-out infinite;
 }
 
 .hand {
     position: absolute;
     width: 3.5vmin;
-    height: 3.5vmin;
+    height: 4vmin;
     background: var(--skin);
-    border-radius: 50%;
+    border-radius: 40% 40% 45% 45%;
     z-index: 30;
-    box-shadow: inset -0.3vmin -0.3vmin 0.5vmin rgba(0, 0, 0, .1);
+    box-shadow: inset -0.2vmin -0.2vmin 0.3vmin rgba(0, 0, 0, .1);
 }
 
 .hand-right {
-    bottom: -0.8vmin;
-    left: 0.3vmin;
-    animation: wave-hand 1.2s ease-in-out infinite;
+    bottom: -1.5vmin;
+    left: 0.2vmin;
 }
 
-/* Left Arm - Holding the flower */
+@keyframes wave-hand {
+
+    0%,
+    100% {
+        transform: rotate(-10deg);
+    }
+
+    50% {
+        transform: rotate(20deg);
+    }
+}
+
+/* Left Arm - Holding the flower (character's left = viewer's RIGHT side) */
 .arm-left {
-    top: 40vmin;
-    left: 10vmin;
+    top: 37vmin;
+    left: 19vmin;
     width: 5vmin;
-    height: 10vmin;
-    transform: rotate(25deg);
-    z-index: 9;
-    transform-origin: top left;
+    height: 9vmin;
+    transform: rotate(-55deg);
+    z-index: 22;
+    transform-origin: top center;
 }
 
 .arm-lower-left {
     top: 7.5vmin;
     left: 0.5vmin;
     width: 4.5vmin;
-    height: 10vmin;
-    transform: rotate(-30deg);
+    height: 9vmin;
+    transform: rotate(55deg);
     transform-origin: top center;
 }
 
 .hand-left {
-    bottom: -0.8vmin;
-    left: 0.3vmin;
+    bottom: -1.5vmin;
+    left: 0.2vmin;
+    transform: scaleX(-1);
 }
 
-@keyframes wave-upper {
-    0%, 100% { transform: rotate(60deg); }
-    50% { transform: rotate(75deg); }
-}
 
-@keyframes wave-lower {
-    0%, 100% { transform: rotate(50deg); }
-    50% { transform: rotate(70deg); }
-}
-
-@keyframes wave-hand {
-    0%, 100% { transform: rotate(0deg); }
-    25% { transform: rotate(15deg); }
-    75% { transform: rotate(-15deg); }
-}
 
 /* ---------- LEGS (standing pose) ---------- */
 .legs {
@@ -620,18 +672,25 @@ body {
    ============================================ */
 .rose-group {
     position: absolute;
-    top: 22vmin;
-    left: 9vmin;
+    top: 2vmin;
+    left: 24vmin;
     width: 14vmin;
     height: 35vmin;
-    z-index: 17;
+    z-index: 23;
     transform-origin: bottom center;
     animation: rose-sway 4s ease-in-out infinite;
 }
 
 @keyframes rose-sway {
-    0%, 100% { transform: rotate(-1.5deg); }
-    50% { transform: rotate(2.5deg); }
+
+    0%,
+    100% {
+        transform: rotate(-1.5deg);
+    }
+
+    50% {
+        transform: rotate(2.5deg);
+    }
 }
 
 .rose-bloom {
@@ -643,9 +702,17 @@ body {
 }
 
 @keyframes bloom-open {
-    0% { transform: scale(0); }
-    60% { transform: scale(1.15); }
-    100% { transform: scale(1); }
+    0% {
+        transform: scale(0);
+    }
+
+    60% {
+        transform: scale(1.15);
+    }
+
+    100% {
+        transform: scale(1);
+    }
 }
 
 .rose-petal {
@@ -653,7 +720,7 @@ body {
     border-radius: 50% 50% 45% 55% / 55% 55% 45% 45%;
     background: linear-gradient(135deg, var(--rlight) 0%, var(--rpink) 50%, var(--rdark) 100%);
     opacity: .95;
-    box-shadow: 
+    box-shadow:
         inset 0 0 1.5vmin rgba(255, 255, 255, .4),
         0 0.2vmin 0.5vmin rgba(0, 0, 0, .1);
 }
@@ -722,9 +789,9 @@ body {
     top: 10vmin;
     left: 50%;
     transform: translateX(-50%);
-    width: 1vmin;
+    width: 1.5vmin;
     height: 28vmin;
-    background: 
+    background:
         linear-gradient(to left, rgba(0, 0, 0, .1), transparent, rgba(255, 255, 255, .1)),
         linear-gradient(to top, transparent 5%, var(--stem), var(--stem-dk));
     border-radius: 0.6vmin;
@@ -732,7 +799,9 @@ body {
 }
 
 @keyframes grow-stem {
-    0% { height: 0; }
+    0% {
+        height: 0;
+    }
 }
 
 .rose-leaf {
@@ -760,7 +829,9 @@ body {
 }
 
 @keyframes leaf-g {
-    0% { transform: scale(0); }
+    0% {
+        transform: scale(0);
+    }
 }
 
 /* Rose glow */
@@ -788,22 +859,28 @@ body {
 }
 
 @keyframes glow-p {
-    0%, 100% { 
+
+    0%,
+    100% {
         transform: translateX(-50%) scale(1);
         opacity: .6;
     }
-    50% { 
+
+    50% {
         transform: translateX(-50%) scale(1.4);
         opacity: 1;
     }
 }
 
 @keyframes glow-p2 {
-    0%, 100% { 
+
+    0%,
+    100% {
         transform: translateX(-50%) scale(0.9);
         opacity: .5;
     }
-    50% { 
+
+    50% {
         transform: translateX(-50%) scale(1.2);
         opacity: .9;
     }
@@ -828,31 +905,64 @@ body {
     height: 1vmin;
 }
 
-.sparkle--1 { top: -2vmin; left: 15%; animation-delay: 0s; }
-.sparkle--2 { top: 1vmin; left: 85%; animation-delay: 0.8s; }
-.sparkle--3 { top: -4vmin; left: 50%; animation-delay: 1.6s; }
-.sparkle--4 { top: 5vmin; left: 5%; animation-delay: 2.4s; }
-.sparkle--5 { top: -3vmin; left: 75%; animation-delay: 3.2s; }
-.sparkle--6 { top: 0; left: 30%; animation-delay: 4s; }
+.sparkle--1 {
+    top: -2vmin;
+    left: 15%;
+    animation-delay: 0s;
+}
+
+.sparkle--2 {
+    top: 1vmin;
+    left: 85%;
+    animation-delay: 0.8s;
+}
+
+.sparkle--3 {
+    top: -4vmin;
+    left: 50%;
+    animation-delay: 1.6s;
+}
+
+.sparkle--4 {
+    top: 5vmin;
+    left: 5%;
+    animation-delay: 2.4s;
+}
+
+.sparkle--5 {
+    top: -3vmin;
+    left: 75%;
+    animation-delay: 3.2s;
+}
+
+.sparkle--6 {
+    top: 0;
+    left: 30%;
+    animation-delay: 4s;
+}
 
 @keyframes spark {
     0% {
         opacity: 0;
         transform: translateY(0) scale(0);
     }
+
     15% {
         opacity: 1;
         transform: translateY(-3vmin) translateX(-1.5vmin) scale(1);
     }
+
     40% {
         opacity: 1;
         transform: translateY(-10vmin) translateX(2vmin) scale(1.3);
     }
+
     70% {
         opacity: .5;
         transform: translateY(-18vmin) translateX(-1vmin) scale(0.9);
         filter: blur(0.3vmin);
     }
+
     100% {
         opacity: 0;
         transform: translateY(-28vmin) translateX(1vmin) scale(0.3);
@@ -883,37 +993,127 @@ body {
     box-shadow: 0 0 4px rgba(244, 143, 177, .5);
 }
 
-.petal--1 { left: 5%; width: 1.4vmin; height: 2vmin; animation-duration: 9s; animation-delay: 0s; }
-.petal--2 { left: 12%; width: 2vmin; height: 2.6vmin; animation-duration: 11s; animation-delay: 1s; }
-.petal--3 { left: 22%; width: 1.2vmin; height: 1.8vmin; animation-duration: 10s; animation-delay: 3s; }
-.petal--4 { left: 35%; width: 1.8vmin; height: 2.4vmin; animation-duration: 12s; animation-delay: 2s; }
-.petal--5 { left: 48%; width: 1.5vmin; height: 2vmin; animation-duration: 9.5s; animation-delay: 4s; }
-.petal--6 { left: 58%; width: 2.2vmin; height: 2.8vmin; animation-duration: 10.5s; animation-delay: 0.5s; }
-.petal--7 { left: 70%; width: 1.3vmin; height: 1.7vmin; animation-duration: 11s; animation-delay: 3.5s; }
-.petal--8 { left: 82%; width: 1.8vmin; height: 2.4vmin; animation-duration: 9s; animation-delay: 2.5s; }
-.petal--9 { left: 8%; width: 1.4vmin; height: 2vmin; animation-duration: 13s; animation-delay: 5s; }
-.petal--10 { left: 42%; width: 1.7vmin; height: 2.2vmin; animation-duration: 10s; animation-delay: 1.5s; }
-.petal--11 { left: 65%; width: 2vmin; height: 2.6vmin; animation-duration: 11.5s; animation-delay: 4.5s; }
-.petal--12 { left: 90%; width: 1.4vmin; height: 1.8vmin; animation-duration: 12s; animation-delay: 6s; }
+.petal--1 {
+    left: 5%;
+    width: 1.4vmin;
+    height: 2vmin;
+    animation-duration: 9s;
+    animation-delay: 0s;
+}
+
+.petal--2 {
+    left: 12%;
+    width: 2vmin;
+    height: 2.6vmin;
+    animation-duration: 11s;
+    animation-delay: 1s;
+}
+
+.petal--3 {
+    left: 22%;
+    width: 1.2vmin;
+    height: 1.8vmin;
+    animation-duration: 10s;
+    animation-delay: 3s;
+}
+
+.petal--4 {
+    left: 35%;
+    width: 1.8vmin;
+    height: 2.4vmin;
+    animation-duration: 12s;
+    animation-delay: 2s;
+}
+
+.petal--5 {
+    left: 48%;
+    width: 1.5vmin;
+    height: 2vmin;
+    animation-duration: 9.5s;
+    animation-delay: 4s;
+}
+
+.petal--6 {
+    left: 58%;
+    width: 2.2vmin;
+    height: 2.8vmin;
+    animation-duration: 10.5s;
+    animation-delay: 0.5s;
+}
+
+.petal--7 {
+    left: 70%;
+    width: 1.3vmin;
+    height: 1.7vmin;
+    animation-duration: 11s;
+    animation-delay: 3.5s;
+}
+
+.petal--8 {
+    left: 82%;
+    width: 1.8vmin;
+    height: 2.4vmin;
+    animation-duration: 9s;
+    animation-delay: 2.5s;
+}
+
+.petal--9 {
+    left: 8%;
+    width: 1.4vmin;
+    height: 2vmin;
+    animation-duration: 13s;
+    animation-delay: 5s;
+}
+
+.petal--10 {
+    left: 42%;
+    width: 1.7vmin;
+    height: 2.2vmin;
+    animation-duration: 10s;
+    animation-delay: 1.5s;
+}
+
+.petal--11 {
+    left: 65%;
+    width: 2vmin;
+    height: 2.6vmin;
+    animation-duration: 11.5s;
+    animation-delay: 4.5s;
+}
+
+.petal--12 {
+    left: 90%;
+    width: 1.4vmin;
+    height: 1.8vmin;
+    animation-duration: 12s;
+    animation-delay: 6s;
+}
 
 @keyframes p-fall {
     0% {
         transform: translateY(0) rotate(0) translateX(0);
         opacity: 0;
     }
-    5% { opacity: .8; }
+
+    5% {
+        opacity: .8;
+    }
+
     25% {
         transform: translateY(25vh) rotate(90deg) translateX(4vmin);
         opacity: .9;
     }
+
     50% {
         transform: translateY(50vh) rotate(180deg) translateX(-3vmin);
         opacity: .7;
     }
+
     75% {
         transform: translateY(75vh) rotate(270deg) translateX(5vmin);
         opacity: .4;
     }
+
     100% {
         transform: translateY(105vh) rotate(360deg) translateX(-2vmin);
         opacity: 0;
@@ -971,15 +1171,21 @@ body {
         transform: translateY(0) translateX(0) rotate(0) scale(0);
         opacity: 0;
     }
+
     10% {
         opacity: 1;
         transform: translateY(-12vh) translateX(calc(var(--drift)*.2)) rotate(-8deg) scale(1);
     }
+
     50% {
         opacity: .8;
         transform: translateY(-55vh) translateX(var(--drift)) rotate(12deg) scale(1.1);
     }
-    80% { opacity: .3; }
+
+    80% {
+        opacity: .3;
+    }
+
     100% {
         transform: translateY(-110vh) translateX(calc(var(--drift)*.5)) rotate(-8deg) scale(0.9);
         opacity: 0;
@@ -1011,6 +1217,7 @@ body {
     .boy {
         transform: scale(0.75);
     }
+
     .love-text {
         font-size: clamp(1.6rem, 7vmin, 2.2rem);
     }
@@ -1020,13 +1227,17 @@ body {
     .boy {
         transform: scale(0.5);
     }
+
     .love-text-wrap {
         top: 2%;
     }
 }
 
 @media(prefers-reduced-motion:reduce) {
-    *, *::before, *::after {
+
+    *,
+    *::before,
+    *::after {
         animation-duration: .01ms !important;
         animation-iteration-count: 1 !important;
     }
